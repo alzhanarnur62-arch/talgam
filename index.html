@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Талғам: фильм, кітап және курс ұсынатын жүйе</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23e9b44c'/%3E%3Cpath d='M8 9h16v4h-6v11h-4V13H8z' fill='%2317181c'/%3E%3C/svg%3E">
+<meta name="description" content="Қызығушылығыңызға сай фильм, кітап және оқу курсын ұсынатын жүйе. Оқу жобасы.">
+<meta property="og:title" content="Талғам">
+<meta property="og:description" content="Қызығушылығыңызға сай фильм, кітап және оқу курсын ұсынатын жүйе. Оқу жобасы.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <h1>Талғам</h1>
+      <p data-i18n="tagline"></p>
+    </div>
+    <div class="side">
+      <div class="langs" id="langs" role="group" aria-label="Тіл / Язык / Language"></div>
+      <nav id="tabs"></nav>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="interests">
+    <h2 data-i18n="interestsTitle"></h2>
+    <p data-i18n="interestsHint"></p>
+    <div class="chips" id="chips"></div>
+    <div class="profile-line">
+      <span id="profileInfo" aria-live="polite"></span>
+      <button type="button" class="link" id="resetBtn" data-i18n="reset" hidden></button>
+    </div>
+  </div>
+
+  <section>
+    <div class="section-head">
+      <h2 id="recTitle" data-i18n="recTitle"></h2>
+    </div>
+    <p class="empty" id="recEmpty"></p>
+    <div class="grid" id="recGrid"></div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <div>
+        <h2 id="catTitle"></h2>
+        <p id="catCount"></p>
+      </div>
+      <label>
+        <input type="search" id="search">
+      </label>
+    </div>
+    <p class="empty" id="catEmpty" data-i18n="catEmpty" hidden></p>
+    <div class="grid" id="catGrid"></div>
+  </section>
+
+  <details>
+    <summary data-i18n="howTitle"></summary>
+    <ol>
+      <li data-i18n="how1"></li>
+      <li data-i18n="how2"></li>
+      <li data-i18n="how3"></li>
+      <li data-i18n="how4"></li>
+      <li data-i18n="how5"></li>
+    </ol>
+  </details>
+
+  <footer data-i18n="footer"></footer>
+</main>
+
+<dialog id="dialog" aria-labelledby="dlgTitle"></dialog>
+
+<script src="js/data.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/model.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
